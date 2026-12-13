@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "TPS22916BYFPT") (type "KiCad") (uri "C:/Users/sixde/Documents/Watch/PCB/Libraries/TPS22916BYFPT") (options "") (descr ""))
+)
