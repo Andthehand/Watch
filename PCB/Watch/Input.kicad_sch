@@ -1659,6 +1659,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Connects to the ORC-Z017825C-V01 OLED"
+		(exclude_from_sim no)
+		(at 80.264 61.468 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2d64cc64-e37b-4a1f-b205-cecd9e72db57")
+	)
 	(junction
 		(at 173.99 92.71)
 		(diameter 0)
@@ -2190,7 +2200,7 @@
 		(uuid "15faf57c-e6c5-4915-b5d1-7d15a5a4d182")
 	)
 	(hierarchical_label "FT6146_SDA"
-		(shape input)
+		(shape bidirectional)
 		(at 66.04 96.52 180)
 		(effects
 			(font
@@ -2201,7 +2211,7 @@
 		(uuid "2faaef73-3c04-433d-8b19-b754f0b5179c")
 	)
 	(hierarchical_label "FT6146_INT"
-		(shape input)
+		(shape output)
 		(at 66.04 93.98 180)
 		(effects
 			(font
@@ -2211,7 +2221,7 @@
 		)
 		(uuid "3c7f4bcf-8e42-4a59-b84b-147c3de91304")
 	)
-	(hierarchical_label "VBAT"
+	(hierarchical_label "DISPLAY_VBAT"
 		(shape input)
 		(at 93.98 86.36 0)
 		(effects
@@ -2288,7 +2298,7 @@
 		)
 		(uuid "bdac44c7-f4ba-46a1-b036-2a30adb043d5")
 	)
-	(hierarchical_label "VBAT"
+	(hierarchical_label "DISPLAY_VBAT"
 		(shape input)
 		(at 66.04 86.36 180)
 		(effects
@@ -2435,7 +2445,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR050")
 					(unit 1)
 				)
@@ -2476,7 +2486,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 152.908 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -2517,7 +2527,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "R13")
 					(unit 1)
 				)
@@ -2596,7 +2606,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR075")
 					(unit 1)
 				)
@@ -2674,7 +2684,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR052")
 					(unit 1)
 				)
@@ -2753,7 +2763,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR084")
 					(unit 1)
 				)
@@ -2832,7 +2842,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR054")
 					(unit 1)
 				)
@@ -2910,7 +2920,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR083")
 					(unit 1)
 				)
@@ -2991,7 +3001,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "C54")
 					(unit 1)
 				)
@@ -3032,7 +3042,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 152.908 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -3073,7 +3083,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "R10")
 					(unit 1)
 				)
@@ -3151,7 +3161,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR051")
 					(unit 1)
 				)
@@ -3191,7 +3201,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "WatchLocal:Alps_EC05E1220202"
 			(at 158.496 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3235,7 +3245,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "SW5")
 					(unit 1)
 				)
@@ -3313,7 +3323,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR072")
 					(unit 1)
 				)
@@ -3352,7 +3362,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS"
 			(at 228.6 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -3393,7 +3403,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "SW6")
 					(unit 1)
 				)
@@ -3471,7 +3481,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR039")
 					(unit 1)
 				)
@@ -3550,7 +3560,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR077")
 					(unit 1)
 				)
@@ -3590,7 +3600,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 172.212 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -3631,7 +3641,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "R19")
 					(unit 1)
 				)
@@ -3712,7 +3722,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "C22")
 					(unit 1)
 				)
@@ -3789,7 +3799,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR078")
 					(unit 1)
 				)
@@ -3830,7 +3840,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 172.212 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -3871,7 +3881,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "R18")
 					(unit 1)
 				)
@@ -3953,7 +3963,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "C19")
 					(unit 1)
 				)
@@ -4032,7 +4042,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR079")
 					(unit 1)
 				)
@@ -4111,7 +4121,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR038")
 					(unit 1)
 				)
@@ -4151,7 +4161,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 236.982 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -4192,7 +4202,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "R28")
 					(unit 1)
 				)
@@ -4270,7 +4280,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR053")
 					(unit 1)
 				)
@@ -4310,7 +4320,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "5055502420"
+		(property "Footprint" "Molex_505550:5055502420"
 			(at -8.56 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4491,7 +4501,7 @@
 		)
 		(instances
 			(project "Watch"
-				(path "/3fefd855-4bdb-48d5-b94f-1c3eb22673f6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "J2")
 					(unit 1)
 				)

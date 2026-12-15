@@ -1,0 +1,14 @@
+nRF54LM20A-PAXX symbol and FCCSP-98 footprint
+Source https://github.com/hlord2000/nordic-lib-kicad
+License CERN-OHL-P-2.0, included in LICENSE-nordic-lib-kicad.txt.
+This project uses the cached symbol variant and omits the installed footprint's machine-dependent 3D model reference.
+
+WatchLocal symbols
+The USB clamp, flash, debug connector, and associated KiCad symbol artwork are based on KiCad standard library symbols, licensed CC BY-SA 4.0 with the KiCad library exception.
+Sources https://gitlab.com/kicad/libraries/kicad-symbols and https://www.kicad.org/libraries/license/
+
+Alps encoder footprint
+Land geometry from the EC05E1220202 mounting drawing in PCB/Datasheets.
+
+Johanson GNSS chip antenna footprint
+Body and terminal dimensions https://www.johansontechnology.com/docs/4411/Antenna-1575AT43A0040001E.pdf
