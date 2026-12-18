@@ -5714,6 +5714,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 161.29) (xy 63.5 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3f8f26a-cf1f-4319-83da-82e74d53acb2")
+	)
+	(wire
+		(pts
 			(xy 198.12 24.13) (xy 198.12 25.4)
 		)
 		(stroke
@@ -5744,7 +5754,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 160.02) (xy 63.5 162.56)
+			(xy 63.5 161.29) (xy 63.5 162.56)
 		)
 		(stroke
 			(width 0)
@@ -5874,6 +5884,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 161.29) (xy 49.53 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2761f8c-948a-4bd2-af37-bec64c9022e6")
+	)
+	(wire
+		(pts
 			(xy 26.67 43.18) (xy 38.1 43.18)
 		)
 		(stroke
@@ -5981,6 +6001,16 @@
 			(type default)
 		)
 		(uuid "fa782e3f-f833-4255-999a-4ea63bcb4f3f")
+	)
+	(label "VBAT"
+		(at 43.18 161.29 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "66cd602e-efdc-4271-90f7-d19d24adb735")
 	)
 	(hierarchical_label "GPS_3V0"
 		(shape input)
@@ -7898,85 +7928,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V0")
-		(at 63.5 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "656228c4-f47d-4811-94d7-e99a2d016c0e")
-		(property "Reference" "#PWR037"
-			(at 63.5 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V0"
-			(at 63.5 156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 63.5 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V0\""
-			(at 63.5 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "98dd6a43-fef7-4fd1-bcf6-22c83679b78f")
-		)
-		(instances
-			(project "Watch"
-				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/086e959d-1c1d-4fbb-9332-3e0092750240"
-					(reference "#PWR037")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:LED")
-		(at 63.5 166.37 270)
+		(at 63.5 166.37 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7984,10 +7937,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6e501d6b-746a-4e4d-91be-adc3513fa39f")
 		(property "Reference" "D1"
-			(at 66.04 163.5124 90)
+			(at 67.564 163.576 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7997,8 +7949,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LED"
-			(at 66.04 166.0524 90)
+		(property "Value" "White LED"
+			(at 74.676 165.608 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8019,7 +7971,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://look.ams-osram.com/m/154cb4bb5a0ca73d/original/KW-EELP41-RU.pdf"
 			(at 63.5 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -8042,6 +7994,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 63.5 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KW EELP41.RU-S1U1-3K6L-3X4X-5-R18"
 			(at 63.5 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -9672,6 +9635,86 @@
 			(project "Watch"
 				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/086e959d-1c1d-4fbb-9332-3e0092750240"
 					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 53.34 161.29 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2d63d09-41f9-46f7-b99f-a5c1b2890a54")
+		(property "Reference" "R31"
+			(at 53.34 157.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 53.34 159.385 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 53.34 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 53.34 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7d93cbd3-4050-4e6a-b7de-4eefaf234b7e")
+		)
+		(pin "1"
+			(uuid "19457dc7-108b-42e8-8925-79217e88e8a1")
+		)
+		(instances
+			(project "Watch"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/086e959d-1c1d-4fbb-9332-3e0092750240"
+					(reference "R31")
 					(unit 1)
 				)
 			)

@@ -3162,6 +3162,27 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "VBAT should never go bellow +3V3 \nbecause of OLED VBAT"
+		(exclude_from_sim no)
+		(at 193.04 136.398 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "23174de5-c6a8-4d82-97e6-3baacd7a1940")
+	)
+	(text "Configure LSOUT2 in load-switch mode for OLED."
+		(exclude_from_sim no)
+		(at 179.832 113.792 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "48ba160d-52b4-4083-a632-b6a69bf07ae8")
+	)
 	(text "Configure LSOUT1 in load-switch mode for GNSS."
 		(exclude_from_sim no)
 		(at 179.832 108.966 0)
@@ -3183,9 +3204,9 @@
 		)
 		(uuid "d3c36c04-0c17-492c-bd05-46f44a1130b3")
 	)
-	(text "VBAT Can't go below 3V\n"
+	(text "BUCK2 set to 3.0 V for OLED \ntouch supply (TP_VDD 2.8-3.3 V)."
 		(exclude_from_sim no)
-		(at 193.04 135.128 0)
+		(at 220.98 103.632 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3248,16 +3269,16 @@
 		(uuid "7715524f-c350-43ef-9728-7fdaf4843967")
 	)
 	(junction
+		(at 220.98 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95bd70a6-ffe4-46b5-8de7-d5b29431acc3")
+	)
+	(junction
 		(at 205.74 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "962bf011-a7bf-43a9-9d4e-b4513719b502")
-	)
-	(junction
-		(at 200.66 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9d5b81fc-3d72-4824-8bc4-7d938d1bc4df")
 	)
 	(junction
 		(at 41.91 113.03)
@@ -3495,6 +3516,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 110.49) (xy 220.98 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d3dd730-a04a-4020-bad8-17f207efbc26")
+	)
+	(wire
+		(pts
 			(xy 60.96 93.98) (xy 62.23 93.98)
 		)
 		(stroke
@@ -3655,7 +3686,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 110.49) (xy 200.66 110.49)
+			(xy 177.8 110.49) (xy 220.98 110.49)
 		)
 		(stroke
 			(width 0)
@@ -3995,16 +4026,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 110.49) (xy 204.47 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f09cb26b-4628-4ac0-9fb5-44f7b9ee959a")
-	)
-	(wire
-		(pts
 			(xy 180.34 67.31) (xy 182.88 67.31)
 		)
 		(stroke
@@ -4056,7 +4077,7 @@
 	)
 	(hierarchical_label "PMIC_LSOUT_3V0"
 		(shape output)
-		(at 204.47 110.49 0)
+		(at 224.79 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4237,7 +4258,8 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 200.66 114.3 0)
+		(at 220.98 114.3 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4247,7 +4269,7 @@
 		(dnp no)
 		(uuid "15673b12-d1da-4960-8cd1-7cf7e450744f")
 		(property "Reference" "C43"
-			(at 194.056 112.776 0)
+			(at 227.584 112.776 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4258,7 +4280,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 194.056 115.316 0)
+			(at 227.584 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4269,7 +4291,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 201.6252 118.11 0)
+			(at 220.0148 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4280,7 +4302,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 114.3 0)
+			(at 220.98 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4291,7 +4313,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 200.66 114.3 0)
+			(at 220.98 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6288,7 +6310,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 118.11 0)
+		(at 220.98 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6298,7 +6320,7 @@
 		(dnp no)
 		(uuid "c743fa94-db78-424d-8f39-fb42a334b074")
 		(property "Reference" "#PWR0109"
-			(at 200.66 124.46 0)
+			(at 220.98 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6309,7 +6331,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 122.174 0)
+			(at 220.98 122.174 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6319,7 +6341,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 118.11 0)
+			(at 220.98 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6330,7 +6352,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 118.11 0)
+			(at 220.98 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6341,7 +6363,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 200.66 118.11 0)
+			(at 220.98 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6630,7 +6652,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d9a39b14-abd7-4949-9762-d27bab01b20b")
 		(property "Reference" "#PWR0107"
 			(at 195.58 96.52 0)
@@ -6644,7 +6665,7 @@
 			)
 		)
 		(property "Value" "+3V0"
-			(at 195.58 87.63 0)
+			(at 195.326 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
