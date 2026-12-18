@@ -4909,7 +4909,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "503030 Battery"
+		(property "Value" "Adafruit 4236 LiPo"
 			(at 218.44 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4943,6 +4943,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 217.17 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Battery_Datasheet" "https://cdn-shop.adafruit.com/product-files/4236/4236_ds_LP552535%20420mAh%203.7V.pdf"
 			(at 217.17 133.35 0)
 			(hide yes)
 			(show_name no)
