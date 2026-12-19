@@ -738,7 +738,7 @@
         "uuid": "7e29169f-3948-45a5-9fc9-3c919aaf6eb6"
       }
     ],
-    "used_designators": "U1-14,AE1,AE3-4,L1-11,#PWR1-123,C1-59,FB1-2,Y1-4,J1-9,SW1-6,R1-28,P1-3,D1-14,Q1-3,BT1",
+    "used_designators": "U1-14,AE1,AE3-4,L1-11,#PWR1-123,#PWR901-902,C1-59,FB1-2,Y1-4,J1-9,SW1-6,R1-30,P1-3,D1-14,Q1-3,BT1",
     "variants": []
   },
   "sheets": [
@@ -751,16 +751,16 @@
       "Power Management"
     ],
     [
+      "2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63",
+      "User Input"
+    ],
+    [
       "cf8d3742-b529-41f8-9795-b2981b020f95",
       "MCU"
     ],
     [
       "086e959d-1c1d-4fbb-9332-3e0092750240",
       "Peripherals"
-    ],
-    [
-      "2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63",
-      "User Input"
     ]
   ],
   "text_variables": {},
