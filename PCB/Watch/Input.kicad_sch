@@ -1017,17 +1017,22 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "nPM1300 GPIO1 has an internal pull-up and debounce."
+		(exclude_from_sim no)
+		(at 162.56 105.918 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "7c7279ad-91b5-4431-8a81-b81acf8ad09b")
+	)
 	(junction
 		(at 118.11 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2e72a20a-97ae-4614-852c-9cc226ee1ea3")
-	)
-	(junction
-		(at 182.88 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "37a9bf04-ea21-47df-b819-73fdc560d2ba")
 	)
 	(junction
 		(at 118.11 87.63)
@@ -1056,16 +1061,6 @@
 			(type default)
 		)
 		(uuid "05dd6c8b-eda9-468c-9882-fd815465da29")
-	)
-	(wire
-		(pts
-			(xy 182.88 96.52) (xy 182.88 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d638f06-0688-4a7b-8293-116f57a5080b")
 	)
 	(wire
 		(pts
@@ -1139,23 +1134,13 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 96.52) (xy 182.88 96.52)
+			(xy 177.8 96.52) (xy 186.69 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4da8e537-4e0a-495f-a57e-9a77dd1c6143")
-	)
-	(wire
-		(pts
-			(xy 182.88 96.52) (xy 186.69 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58802229-d466-469b-90f8-af193483b5a5")
 	)
 	(wire
 		(pts
@@ -1196,16 +1181,6 @@
 			(type default)
 		)
 		(uuid "c0c5ce4e-47d0-42a7-aad6-5d43fc6f5dc1")
-	)
-	(wire
-		(pts
-			(xy 182.88 96.52) (xy 182.88 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c69a8d3a-ef96-44bf-b5a3-87331ee45096")
 	)
 	(wire
 		(pts
@@ -1446,244 +1421,6 @@
 			(project "Watch"
 				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR075")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 182.88 105.41 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "209c2a6d-8aa8-4f55-b128-a56a2ce54048")
-		(property "Reference" "#PWR084"
-			(at 182.88 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 182.88 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1611aeef-e6eb-4331-a62f-e5472a9b9b1e")
-		)
-		(instances
-			(project "Watch"
-				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
-					(reference "#PWR084")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V0")
-		(at 182.88 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "365adac3-9552-4100-bea4-417e33f6694c")
-		(property "Reference" "#PWR083"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V0"
-			(at 182.88 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V0\""
-			(at 182.88 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5a896148-653f-4be2-a46f-dc369975ffe6")
-		)
-		(instances
-			(project "Watch"
-				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
-					(reference "#PWR083")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 182.88 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "36ab6453-1b90-4dc6-8319-57adeb8a119b")
-		(property "Reference" "C54"
-			(at 185.928 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 185.928 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 183.8452 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 182.88 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4f4bc1f1-2af0-4014-9c60-fe52cd443d96")
-		)
-		(pin "2"
-			(uuid "3ae6dc02-e4a7-443f-8885-9b5006f8799e")
-		)
-		(instances
-			(project "Watch"
-				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
-					(reference "C54")
 					(unit 1)
 				)
 			)
@@ -2569,87 +2306,6 @@
 			(project "Watch"
 				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
 					(reference "#PWR079")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 182.88 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f09294bc-447a-440e-ab00-d6af94d0431d")
-		(property "Reference" "R28"
-			(at 185.42 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 185.42 92.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 181.102 91.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c6bff2f8-37c8-4fbe-9343-3a7129e2eceb")
-		)
-		(pin "1"
-			(uuid "5eaeaea3-2c13-4a98-856c-a902b9a465d2")
-		)
-		(instances
-			(project "Watch"
-				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/2d65be9b-bf25-49d0-a4ee-47aa1d8ddd63"
-					(reference "R28")
 					(unit 1)
 				)
 			)

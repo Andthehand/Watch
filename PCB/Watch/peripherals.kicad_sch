@@ -6242,6 +6242,12 @@
 		(uuid "2fd6c07c-3035-42db-a03a-d78a167c4b5d")
 	)
 	(junction
+		(at 146.05 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3d6c6204-8fd1-40d5-acea-f8780d514134")
+	)
+	(junction
 		(at 105.41 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6425,23 +6431,13 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 114.3) (xy 189.23 114.3)
+			(xy 146.05 137.16) (xy 158.75 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "039d6606-e361-45f4-b016-afb7ab8ea9ce")
-	)
-	(wire
-		(pts
-			(xy 158.75 139.7) (xy 156.21 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c5b4df6-6dbf-42b4-8f7e-bccb1a1b2c59")
+		(uuid "0b003472-229d-4e6b-b617-b393ec8151ce")
 	)
 	(wire
 		(pts
@@ -6492,16 +6488,6 @@
 			(type default)
 		)
 		(uuid "1c53150f-371c-4e56-bbec-7c4539ec8f07")
-	)
-	(wire
-		(pts
-			(xy 186.69 116.84) (xy 189.23 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f14e4e9-8232-455a-a200-d3834fb7dddf")
 	)
 	(wire
 		(pts
@@ -6575,16 +6561,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 137.16) (xy 158.75 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44df46db-0ed9-4a01-82ae-1ba470d99414")
-	)
-	(wire
-		(pts
 			(xy 82.55 69.85) (xy 83.82 69.85)
 		)
 		(stroke
@@ -6632,16 +6608,6 @@
 			(type default)
 		)
 		(uuid "51e6a73f-6dd6-40ba-bc3a-2c003d902ced")
-	)
-	(wire
-		(pts
-			(xy 158.75 119.38) (xy 156.21 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51ef0fcf-53d7-411a-8998-3f7bce8223db")
 	)
 	(wire
 		(pts
@@ -6975,7 +6941,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 127) (xy 146.05 143.51)
+			(xy 146.05 127) (xy 146.05 137.16)
 		)
 		(stroke
 			(width 0)
@@ -7485,6 +7451,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 137.16) (xy 146.05 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f575b27b-a444-4bfb-9348-1deed7f24646")
+	)
+	(wire
+		(pts
 			(xy 110.49 39.37) (xy 118.11 39.37)
 		)
 		(stroke
@@ -7502,16 +7478,6 @@
 			(type default)
 		)
 		(uuid "f7f6662c-c9c3-4d39-8c24-402bb6e1b06e")
-	)
-	(wire
-		(pts
-			(xy 158.75 116.84) (xy 156.21 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa03c386-5099-409a-a93c-b0ccfe78de1b")
 	)
 	(wire
 		(pts
@@ -7555,16 +7521,6 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 137.16) (xy 189.23 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff4f07ad-f693-4e02-b17d-4d181a7dcbef")
-	)
-	(wire
-		(pts
 			(xy 171.45 101.6) (xy 173.99 101.6)
 		)
 		(stroke
@@ -7573,72 +7529,22 @@
 		)
 		(uuid "ffc4b574-37bf-4b0c-94e5-bee14fe60fc3")
 	)
-	(label "QSPI_IO2"
-		(at 156.21 139.7 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "1d77fb0d-85ef-4067-9223-b586231a2ce4")
-	)
-	(label "QSPI_IO3"
-		(at 189.23 137.16 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "53d306d2-4f32-4f45-99bd-4bf9ee229b35")
-	)
-	(label "QSPI_SCK"
-		(at 156.21 116.84 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "57d1e9fa-6e11-400b-ba01-844a05565153")
-	)
 	(label "VBAT"
 		(at 20.32 160.02 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
 		(uuid "66cd602e-efdc-4271-90f7-d19d24adb735")
-	)
-	(label "QSPI_IO1"
-		(at 189.23 116.84 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "996e558a-d606-4a8b-bd73-b3be9a317cfa")
-	)
-	(label "QSPI_IO0"
-		(at 156.21 119.38 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "9f39d66f-066a-4b0a-b67e-8547540e0a10")
 	)
 	(hierarchical_label "GPS_3V0"
 		(shape input)
 		(at 62.23 22.86 90)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -7665,6 +7571,17 @@
 			(justify right)
 		)
 		(uuid "13168ebd-97bf-4f9f-9e85-9af8cbe747c5")
+	)
+	(hierarchical_label "QSPI_IO3"
+		(shape bidirectional)
+		(at 186.69 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1edfb822-0e65-491e-9ed9-312a83384280")
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
@@ -7699,12 +7616,23 @@
 		)
 		(uuid "23416c19-85eb-4642-8e33-ecd9322e8018")
 	)
+	(hierarchical_label "QSPI_SCK"
+		(shape input)
+		(at 158.75 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "29fab14f-2af7-4a77-a6ed-3c714d7a71a0")
+	)
 	(hierarchical_label "FLASH_CS"
 		(shape input)
 		(at 96.52 166.37 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
@@ -7748,7 +7676,7 @@
 		(at 190.5 46.99 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
@@ -7756,10 +7684,10 @@
 	)
 	(hierarchical_label "CO5300_CS"
 		(shape input)
-		(at 189.23 114.3 0)
+		(at 186.69 114.3 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -7814,7 +7742,7 @@
 		(at 52.07 44.45 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
@@ -7880,7 +7808,7 @@
 		(at 52.07 67.31 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
@@ -7919,6 +7847,28 @@
 		)
 		(uuid "bf367ae1-0c66-4dde-884e-fdca594cd4f0")
 	)
+	(hierarchical_label "QSPI_IO1"
+		(shape bidirectional)
+		(at 186.69 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c32e3194-899d-4c87-ad6f-a076014369ce")
+	)
+	(hierarchical_label "QSPI_IO0"
+		(shape bidirectional)
+		(at 158.75 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c43b37c5-3f5b-4b3a-9859-5af4ba01dae0")
+	)
 	(hierarchical_label "CO5300_RST"
 		(shape input)
 		(at 158.75 111.76 180)
@@ -7935,7 +7885,7 @@
 		(at 52.07 46.99 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.27 1.27)
 			)
 			(justify right)
 		)
@@ -7968,11 +7918,22 @@
 		(at 186.69 87.63 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "e2b038de-f344-420f-b8a3-2c9a26ed981a")
+	)
+	(hierarchical_label "QSPI_IO2"
+		(shape bidirectional)
+		(at 158.75 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e8437eb6-eaa7-4970-b1ce-10a0874b90ea")
 	)
 	(hierarchical_label "QSPI_SCK"
 		(shape input)
