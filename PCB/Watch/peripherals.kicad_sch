@@ -3167,6 +3167,226 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "LTR_329ALS_01:LTR-329ALS-01"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U5"
+				(at 20.32 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "LTR-329ALS-01"
+				(at 20.32 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "LTR-329ALS-01_LTO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "LTR-329ALS-01"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LTR-329ALS-01"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LTR-329ALS-01_LTO LTR-329ALS-01_LTO-M LTR-329ALS-01_LTO-L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LTR-329ALS-01_0_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -7.62) (xy 33.02 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -7.62) (xy 33.02 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 2.54 0)
+					(length 7.62)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -5.08 0)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -2.54 180)
+					(length 7.62)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 0 180)
+					(length 7.62)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Memory_Flash:GD25QxxxEY"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5970,6 +6190,18 @@
 		(uuid "48836633-ea97-493f-9571-7501b026df75")
 	)
 	(rectangle
+		(start 208.28 119.38)
+		(end 283.21 154.94)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "68d2f0eb-0667-4dcb-993f-4c0a362f3601")
+	)
+	(rectangle
 		(start 85.09 147.32)
 		(end 138.43 196.85)
 		(stroke
@@ -6217,6 +6449,18 @@
 		)
 		(uuid "d31b47ea-81d9-4835-a942-b46109a0b5da")
 	)
+	(text "Ambient Light Sensor"
+		(exclude_from_sim no)
+		(at 209.042 122.682 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ecec57ac-d63c-425e-9e84-e80cf9084487")
+	)
 	(junction
 		(at 105.41 109.22)
 		(diameter 0)
@@ -6246,6 +6490,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3d6c6204-8fd1-40d5-acea-f8780d514134")
+	)
+	(junction
+		(at 223.52 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "433d68a9-fa58-4058-8c3c-4c5e734653e7")
 	)
 	(junction
 		(at 105.41 111.76)
@@ -6300,6 +6550,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9ffb3cfb-85fb-4ba2-9316-75d64d46d4d6")
+	)
+	(junction
+		(at 223.52 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf0e3e40-8992-4a65-af60-783e40a82b36")
 	)
 	(junction
 		(at 203.2 127)
@@ -6428,6 +6684,16 @@
 			(type default)
 		)
 		(uuid "024393bb-5cbb-47f2-82f6-59ce78e58914")
+	)
+	(wire
+		(pts
+			(xy 223.52 140.97) (xy 223.52 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0aef1c4e-a6cb-4d31-b979-8025d6293bfc")
 	)
 	(wire
 		(pts
@@ -6688,6 +6954,26 @@
 			(type default)
 		)
 		(uuid "5d35baf9-1db3-40d1-acd5-368d2e19f238")
+	)
+	(wire
+		(pts
+			(xy 223.52 132.08) (xy 223.52 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ef428c8-ad46-4068-ba48-266c53b9f074")
+	)
+	(wire
+		(pts
+			(xy 223.52 140.97) (xy 226.06 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f97405b-0d48-4f0b-b518-19e758b29dc7")
 	)
 	(wire
 		(pts
@@ -7118,6 +7404,16 @@
 			(type default)
 		)
 		(uuid "b80220c9-619b-47d8-91c1-e048e2931433")
+	)
+	(wire
+		(pts
+			(xy 223.52 133.35) (xy 226.06 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b854750f-e65e-4f8b-b641-b5a9fc7745ca")
 	)
 	(wire
 		(pts
@@ -7759,6 +8055,17 @@
 		)
 		(uuid "621b703f-af09-4e51-8f65-0770921daa1f")
 	)
+	(hierarchical_label "I2C_SDA"
+		(shape bidirectional)
+		(at 266.7 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "62a83eaa-c1cf-44c8-8a81-c8e749a35d3e")
+	)
 	(hierarchical_label "DISPLAY_VBAT"
 		(shape input)
 		(at 158.75 124.46 180)
@@ -7791,6 +8098,17 @@
 			(justify left)
 		)
 		(uuid "87e93cfa-f4a5-4db5-8722-3b111da597b5")
+	)
+	(hierarchical_label "I2C_SCL"
+		(shape input)
+		(at 266.7 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b73a31e-6cff-4a09-9683-30c60a2ce83c")
 	)
 	(hierarchical_label "LRA_EN"
 		(shape input)
@@ -8926,6 +9244,85 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 223.52 142.24 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "322ce870-a9f9-4bce-b3ea-6aa5f5c2eb65")
+		(property "Reference" "#PWR083"
+			(at 223.52 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 223.52 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 223.52 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 223.52 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3da66688-78d0-428d-8cc5-0676de06f012")
+		)
+		(instances
+			(project "Watch"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/086e959d-1c1d-4fbb-9332-3e0092750240"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 228.6 107.95 0)
 		(mirror y)
 		(unit 1)
@@ -8998,6 +9395,83 @@
 			(project "Watch"
 				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/086e959d-1c1d-4fbb-9332-3e0092750240"
 					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V0")
+		(at 223.52 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3627340f-c102-44ef-856a-b12fc7f7a9dd")
+		(property "Reference" "#PWR074"
+			(at 223.52 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V0"
+			(at 223.52 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 223.52 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V0\""
+			(at 223.52 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "429bf15c-459d-4ee7-85ce-d126818be01c")
+		)
+		(instances
+			(project "Watch"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/086e959d-1c1d-4fbb-9332-3e0092750240"
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -12105,6 +12579,94 @@
 		)
 	)
 	(symbol
+		(lib_id "LTR_329ALS_01:LTR-329ALS-01")
+		(at 226.06 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2ab6716-78b4-4055-a2e8-40cabb5fd38d")
+		(property "Reference" "U5"
+			(at 246.38 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "LTR-329ALS-01"
+			(at 246.38 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "LTR-329ALS-01_LTO"
+			(at 226.06 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "LTR-329ALS-01"
+			(at 226.06 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "25356c4c-1337-4d00-ae98-813d71d1abbd")
+		)
+		(pin "1"
+			(uuid "3133525a-4cd6-4184-8d04-86b07cce383d")
+		)
+		(pin "3"
+			(uuid "5e5b9593-37e9-4517-9b6c-33e798413a0a")
+		)
+		(pin "4"
+			(uuid "ec1c1438-5572-4068-90f1-f176233e166e")
+		)
+		(instances
+			(project "Watch"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/086e959d-1c1d-4fbb-9332-3e0092750240"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 72.39 182.88 0)
 		(unit 1)
@@ -13411,6 +13973,88 @@
 			(project "Watch"
 				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/086e959d-1c1d-4fbb-9332-3e0092750240"
 					(reference "L11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 223.52 137.16 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f44460c7-4eb0-4b34-bf8f-22d5438d8c3f")
+		(property "Reference" "C58"
+			(at 219.71 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 219.71 138.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 222.5548 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 223.52 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "45c6089e-3d6d-4077-aba5-3e549dc7d335")
+		)
+		(pin "2"
+			(uuid "3e170820-a931-4435-b0ec-194b07b6e761")
+		)
+		(instances
+			(project "Watch"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/086e959d-1c1d-4fbb-9332-3e0092750240"
+					(reference "C58")
 					(unit 1)
 				)
 			)

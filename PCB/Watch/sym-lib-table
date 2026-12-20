@@ -10,4 +10,5 @@
 	(lib (name "PCM_nordic-lib-kicad-nrf54l") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/WatchLocal/PCM_nordic-lib-kicad-nrf54l.kicad_sym") (options "") (descr ""))
 	(lib (name "WatchLocal") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/WatchLocal/WatchLocal.kicad_sym") (options "") (descr ""))
 	(lib (name "MIA-M10Q-00B") (type "KiCad") (uri "C:/Users/sixde/Documents/Watch/PCB/Libraries/MIA_M10Q_00B/MIA-M10Q-00B.kicad_sym") (options "") (descr ""))
+	(lib (name "LTR_329ALS_01") (type "KiCad") (uri "C:/Users/sixde/Documents/Watch/PCB/Libraries/LTR_329ALS_01/2026-12-20_01-06-57.kicad_sym") (options "") (descr ""))
 )
