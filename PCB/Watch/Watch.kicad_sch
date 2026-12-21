@@ -25,9 +25,9 @@
 		)
 		(uuid "0958ea03-4160-40aa-93e0-2883009fd161")
 	)
-	(text "VBAT Can't go below +3V3\n"
+	(text "OLED supply min. 3.3 V"
 		(exclude_from_sim no)
-		(at 102.616 84.328 0)
+		(at 104.902 84.328 0)
 		(effects
 			(font
 				(size 1.27 1.27)

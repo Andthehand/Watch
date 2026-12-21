@@ -8,4 +8,5 @@
 	(lib (name "WatchLocal") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/WatchLocal.pretty") (options "") (descr ""))
 	(lib (name "PCM_nordic-lib-kicad-nrf54l") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/WatchLocal.pretty") (options "") (descr ""))
 	(lib (name "SAM-M10Q-00B") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/SAM-M10Q-00B/footprints.pretty") (options "") (descr ""))
+	(lib (name "LTR_329ALS_01") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/LTR_329ALS_01/footprints.pretty") (options "") (descr ""))
 )

@@ -41,6 +41,7 @@
         (number "1"
           (effects (font (size 1.016 1.016)))
         )
+      (alternate "SDO (I2C)" input line)
       )
       (pin input line (at -17.78 7.62 0) (length 5.08)
         (name "~{CS}"
