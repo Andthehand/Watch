@@ -2693,6 +2693,16 @@
 		)
 		(uuid "48ba160d-52b4-4083-a632-b6a69bf07ae8")
 	)
+	(text "Populate only if battery \ndoes not have a compatible NTC"
+		(exclude_from_sim no)
+		(at 199.39 148.082 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "526a9f22-4550-4b96-b676-9c90600f94f8")
+	)
 	(text "Configure LSOUT1 in load-switch mode for GNSS."
 		(exclude_from_sim no)
 		(at 196.342 108.966 0)
@@ -2807,6 +2817,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bccea5a4-4021-4ea0-83fc-254e165ade26")
+	)
+	(junction
+		(at 199.39 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d138622c-6614-4417-9b82-4539f01302fc")
 	)
 	(junction
 		(at 212.09 92.71)
@@ -3388,7 +3404,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 133.35) (xy 236.22 133.35)
+			(xy 194.31 133.35) (xy 199.39 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3535,6 +3551,16 @@
 			(type default)
 		)
 		(uuid "f9670efd-05ce-4fd8-9128-45faf82aa837")
+	)
+	(wire
+		(pts
+			(xy 199.39 133.35) (xy 236.22 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc12a029-f0cb-4f97-acea-95b7ed17fc46")
 	)
 	(wire
 		(pts
@@ -4257,6 +4283,83 @@
 			(project "Watch"
 				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/9acadeb7-bf09-4fbc-ac29-3c777c61848f"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 199.39 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3711f980-fd07-4a0d-bb24-f1f81215a8b0")
+		(property "Reference" "#PWR04"
+			(at 199.39 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 199.39 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 199.39 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
+			(at 199.39 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4009c868-1eeb-4039-b624-2996226a35a5")
+		)
+		(instances
+			(project "Watch"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/9acadeb7-bf09-4fbc-ac29-3c777c61848f"
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -6155,6 +6258,87 @@
 			(project "Watch"
 				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/9acadeb7-bf09-4fbc-ac29-3c777c61848f"
 					(reference "#PWR0107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 199.39 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "df084071-efb9-41af-a61d-35bb2a834b78")
+		(property "Reference" "R20"
+			(at 201.93 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0"
+			(at 201.93 138.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 197.612 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 199.39 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d369dcc0-0817-4c65-a8e0-f256724587d7")
+		)
+		(pin "1"
+			(uuid "cb8baf2c-ccad-44b6-bb4c-e3d8dcdd84d5")
+		)
+		(instances
+			(project "Watch"
+				(path "/7e29169f-3948-45a5-9fc9-3c919aaf6eb6/9acadeb7-bf09-4fbc-ac29-3c777c61848f"
+					(reference "R20")
 					(unit 1)
 				)
 			)
